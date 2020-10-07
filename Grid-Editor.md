@@ -12,7 +12,7 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 - Bottom menu bar with Grid Editor (left) and Grid Firmware (right) versions.
 
 <img src="https://github.com/intechstudio/grid-editor/tree/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
-
+![overview](https://github.com/intechstudio/grid-editor/tree/master/wiki/assets/overview.png)
 ## Connecting
 
 On the top you can select and open possible Grid serial ports to start communication with the **Open** button and its companion dropdown menu. These ports are only visible if you connect your controller(s) to your computer. After selecting the desired serial port (starting with **Grid**) hit **Open** and you should see your control surface appear on your screen.
