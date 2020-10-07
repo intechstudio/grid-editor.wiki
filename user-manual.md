@@ -45,9 +45,9 @@ Grid Editor is the configuration software for Grid modular MIDI controllers. It'
 
 **🛑 Important Notice! 🛑**
 
-In order to use the Grid Editor software, first you need to install the new firmware on your Grid modular MIDI controller.
+**In order to use the Grid Editor software, first you need to install the new firmware on your Grid modular MIDI controller.**
 
-<a href="https://github.com/intechstudio/grid-fw/wiki/user-manual">GUIDE</a>
+[**Guide to install the firmware is here!**](https://github.com/intechstudio/grid-fw/wiki/user-manual)
 
 > Grid Editor is in <i>alpha</i> state. The word <i>alpha</i> refers to the maturity of the software, bugs and crashes are expected. Please stick with us, doing our best to improve the software.
 
