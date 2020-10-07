@@ -20,7 +20,7 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 
 On the top you can select and open possible Grid serial ports to start communication with the **Open** button and its companion dropdown menu. These ports are only visible if you connect your controller(s) to your computer. After selecting the desired serial port (starting with **Grid**) hit **Open** and you should see your control surface appear on your screen.
 
-<img src="./assets/connect_port.PNG" alt="connect_port" style="zoom:80%;float:left;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/connect_port.PNG" alt="connect_port" style="zoom:80%;float:left;" />
 
 Properties of the bar at the top of the Editor window:
 
@@ -36,7 +36,7 @@ Properties of the bar at the top of the Editor window:
 
 Global Settings panel reflects changes made on all the connected control modules as a control surface. As of today, Bank settings are the global settings.
 
-<img src="./assets/global_settings.PNG" alt="global_settings" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/global_settings.PNG" alt="global_settings" style="zoom:80%;" />
 
 ### Banks
 
@@ -72,7 +72,7 @@ A Control Element refers to a specific potentiometer, button, encoder or fader o
 
 The top of the Element Settings panel will show which <span style="color:#e4d203;background:#2a3439;padding-left:4px;padding-right:4px;">module</span> type and <span style="color:#e4d203;background:#2a3439; padding-left:4px;padding-right:4px;">control element number</span> you are interacting with.
 
-<img src="./assets/elementsettingstop.png" alt="element_settings_top" style="zoom:80%;margin-top:12px;margin-bottom:12px;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/elementsettingstop.png" alt="element_settings_top" style="zoom:80%;margin-top:12px;margin-bottom:12px;" />
 
 > Encoders (EN16) can be selected by pressing the knobs!
 
@@ -135,7 +135,7 @@ Actions describe functions that you can assign to inputs (events) on a per-Eleme
 
 From a drop-down list you can choose various actions. Each action has different input fields. Some input fields will offer suggestions for the given action. An action and its values have to be validated before configuration can happen. Actions have an order number, they are sent out to the computer in descending order from top to bottom. Each action have a name, order change buttons and a remove button.
 
-<img src="./assets/how_it_works.png" alt="how_it_works" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/how_it_works.png" alt="how_it_works" style="zoom:80%;" />
 
 ##### Template Parameters
 
@@ -178,7 +178,7 @@ Grid's unique feature is that you can reposition interconnected modules on the f
 
 By default Grid sends MIDI Dynamic actions upon interacting with Control Elements. You can overwrite the default behaviour by using the MIDI Dynamic action. In MIDI Dynamic mode the MIDI channel used to send out the MIDI messages are determined by Grid, based on the module position.
 
-<img src="./assets/midi_dynamic.png" alt="midi_dynamic" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/midi_dynamic.png" alt="midi_dynamic" style="zoom:80%;" />
 
 - First Input Field (Command)
 
@@ -208,7 +208,7 @@ By default Grid sends MIDI Dynamic actions upon interacting with Control Element
 
 With the MIDI static action you can define a full MIDI message, including the MIDI channel.
 
-<img src="./assets/midi_static.png" alt="midi_static" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/midi_static.png" alt="midi_static" style="zoom:80%;" />
 
 - Channel
 
@@ -246,7 +246,7 @@ LED Color action is used to set the color of a Control Element.
 
 > It's best used with LED Phase action: LED Color will only set the color, LED Phase handles the LED intensity!
 
-<img src="./assets/led_color.png" alt="led_color" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/led_color.png" alt="led_color" style="zoom:80%;" />
 
 - Element
 
@@ -295,7 +295,7 @@ LED Color action is used to set the color of a Control Element.
 
 The LED Phase action changes the intensity of a LED.
 
-<img src="./assets/led_phase.png" alt="led_phase" style="zoom:80%;float:left;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/led_phase.png" alt="led_phase" style="zoom:80%;float:left;" />
 
 - Element
 
@@ -327,7 +327,7 @@ This is a special action, without validator. To trigger the validity change dete
 
 > This is a development tool mostly for now, although with further documentation interesting things can be presented, like sending SySex or other unique messages to the computer.
 
-<img src="./assets/raw.png" alt="raw" style="zoom:80%;float:" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/raw.png" alt="raw" style="zoom:80%;float:" />
 
 ### Local Commands
 
@@ -337,7 +337,7 @@ The **Recall** is available on the user interface, although it does not reload t
 
 The **Clear** button clears ***all*** the non-global configuration from you connected control surface.
 
-<img src="./assets/store_local.PNG" alt="store_local" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/store_local.PNG" alt="store_local" style="zoom:80%;" />
 
 
 
@@ -347,7 +347,7 @@ We have implemented in the alpha release a feedback form, with a simple text box
 
 You can also subscribe to our newsletter, privacy policy applies.
 
-<img src="./assets/feedback_form.PNG" alt="feedback_form" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/feedback_form.PNG" alt="feedback_form" style="zoom:80%;" />
 
 ## Navigation
 
