@@ -35,17 +35,61 @@ Grid Editor is the configuration software for Grid modular MIDI controllers. It'
 
 > Grid Editor is in *alpha* state. The word *alpha* refers to the maturity of the software, bugs and crashes are expected. Please stick with us, doing our best to improve the software.
 
+## Install Guide
+
+We are building the Grid Editor for Mac OS, Windows and Linux. Here you can find the respective guides and information.
+
+### Mac OS
+
+Grid Editor is a signed and notarized application with a valid developer ID issued by Apple Inc. Tested on High Sierra (10.13) and other versions are also being tested soon. Different versions may give an alert of **unidentified developer**, resulting in blocking the application from opening. This can be overridden by following this guide by Apple.
+
+ https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac
+
+If this happens with you too, let us know. We do our best to make Grid Editor compatible with various mac OS. 
+
+#### Download
+
+[![GitHub release](https://img.shields.io/github/release/intechstudio/grid-editor)](https://github.com/intechstudio/grid-editor/releases/latest)
+
+- You will need the **grid_editor\_Setup-\{release number}.zip** file to be downloaded and unzipped.
+- After unzipping move the **Grid Editor.app** to the *Applications* folder.
+- Launch the app.
+
+#### Update
+
+Grid Editor has self-update functionality. This does only work, if your mac OS validates the application on first download. If it fails to validate the app, the updates downloaded in the background are also failing in validation. We are still debugging how we can make sure that the user is notified on validation problems and is directed to proper solution when it comes to updating the app. Removing previous app version and installing the fresh release is always an option.
+
+### Windows
+
+Grid Editor is not a signed application in the alpha release stage. Up until app signing, security warnings may appear. We have tested the application extensively on Windows 10.
+
+#### Download 
+
+[![GitHub release](https://img.shields.io/github/release/intechstudio/grid-editor)](https://github.com/intechstudio/grid-editor/releases/latest)
+
+- You will need the **grid_editor\_Setup-\{release number}.exe** file to be downloaded and unzipped.
+- Launch the downloaded **.exe** and start installation.
+- Windows may show an application install security warning. Choose to run the app anyway.
+- Launch the installed app.
+
+#### Update 
+
+Grid Editor has self-update functionality. We had no issues as of today with this functionality on Windows.
+
+### Linux
+
+More information coming soon.
+
 ## Overview
 
 Opening up the Grid Editor, a similar view should be visible (yes, if you have EN16, then that will show up). The program's logic follows this pattern from top left to right:
 
-- Open connection with Grid control surface and the Editor software;
-- Set Global Settings which are reflected on the control surface as a whole;
-- Set specific settings on each control element on the Element Settings panel;
-- Bottom menu bar with Grid Editor (left) and Grid Firmware (right) versions.
+- **Top**: Open connection with Grid control surface and the Editor software;
+- **Left**: Set Global Settings which are reflected on the control surface as a whole;
+- **Right**: Set specific settings on each control element on the Element Settings panel;
+- **Bottom**: Menu bar with Grid Editor (left) and Grid Firmware (right) versions.
 
-<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
-
+<img src=".https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
 
 ## Connecting
 
@@ -164,7 +208,7 @@ Actions describe functions that you can assign to inputs (events) on a per-Eleme
 
 #### How it works
 
-From a drop-down list you can choose various actions. Each action has different input fields. Some input fields will offer suggestions for the given action. An action and its values have to be validated before configuration can happen. Actions have an order number, they are sent out to the computer in descending order from top to bottom. Each action have a name, order change buttons and a remove button.
+From a drop-down list you can choose various actions. Each action has different input fields. Some input fields will offer suggestions for the given action. An action and its values have to be validated before configuration can happen. Actions have an order number, they are sent out to the computer in order from top to bottom. Each action has a name,  two order change buttons and a remove button.
 
 <img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/how_it_works.png" alt="how_it_works" style="zoom:80%;" />
 
@@ -172,7 +216,7 @@ From a drop-down list you can choose various actions. Each action has different 
 
 Some actions have input fields with template parameters. These template parameters may feel alien at first but it's one of the cool things making Grid stand out.
 
-The template parameters are not constant values, instead Grid renders the corresponding values in the messages in the background. For example under the MIDI Dynamic action, you don't have to set each Control Element's second parameter (pitch or control number) to a constant value (12 or 14), instead you can use the template parameter A0 to tell Grid: you can assign this selected Control Element default number to the second parameter.
+The template parameters are not constant values, instead Grid renders the corresponding values in the background through messages. For example under the MIDI Dynamic action, you won't have to set each Control Element's second parameter (pitch or control number) to a constant value (12 or 14), instead you can use the template parameter A0 to tell Grid: you can assign this selected Control Element default number to the second parameter.
 
 Control Element Parameters:
 
@@ -180,7 +224,7 @@ Control Element Parameters:
 
 - **A1**: Control Element's default control number in reverse
 
-  This is because Drum Rack.
+  This is because of Drum Rack.
 
 - **A2**: Absolute value of the control element in 7-bit (0...127, use it with MIDI)
 
@@ -207,13 +251,13 @@ Global Parameters:
 
 Grid's unique feature is that you can reposition interconnected modules on the fly and get new mapping options in each position. 
 
-By default Grid sends MIDI Dynamic actions upon interacting with Control Elements. You can overwrite the default behaviour by using the MIDI Dynamic action. In MIDI Dynamic mode the MIDI channel used to send out the MIDI messages are determined by Grid, based on the module position.
+By default Grid sends MIDI Dynamic actions upon interacting with Control Elements. You can overwrite the default behaviour by using the MIDI Dynamic action. In MIDI Dynamic mode the MIDI channel used to send out the MIDI messages are determined by Grid, based on the position of the module.
 
 <img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/midi_dynamic.png" alt="midi_dynamic" style="zoom:80%;" />
 
 - First Input Field (Command)
 
-  Set here the MIDI Commands, Note On / Note Off or Control Change.
+  Choose between MIDI Commands, Note On / Note Off or Control Change here.
   This input field can accept hex strings as well as numbers.
   For example <span style="font-family:monospace">0x90</span> equals with *144* which equals with *Note On*. Try it out!
 
@@ -249,7 +293,7 @@ With the MIDI static action you can define a full MIDI message, including the MI
 
 - Command
 
-  Set here the MIDI Commands, Note On / Note Off or Control Change.
+  Choose between MIDI Commands, Note On / Note Off or Control Change here.
   This input field can accept hex strings as well as numbers.
   For example <span style="font-family:monospace">0xb0</span> equals with *176* which equals with *Control Change*. Try it out!
 
@@ -269,7 +313,7 @@ With the MIDI static action you can define a full MIDI message, including the MI
 
   **Valid values**: 0-127
 
-> Prior to the Grid Editor release we often referred to this as *Absolute Mode*, but this terminology was confusing with the absolute change values* and switched to *Static Mode* instead.
+> Prior to the Grid Editor release we often referred to this as *Absolute Mode*, but this terminology was confusing with the *absolute change values* and switched to *Static Mode* instead.
 
 ##### LED Color
 
@@ -299,19 +343,19 @@ LED Color action is used to set the color of a Control Element.
 
 - Red
 
-  Set the red component of the LED color.
+  Set the red component of the RGB LED color.
 
   **Valid Values**: 0-255
 
 - Green
 
-  Set the green component of the LED color.
+  Set the green component of the RGB LED color.
 
   **Valid values**: 0-255
 
 - Blue 
 
-  Set the green component of the LED color.
+  Set the green component of the RGB LED color.
 
   **Valid values**: 0-255
 
@@ -348,7 +392,7 @@ The LED Phase action changes the intensity of a LED.
 
 - Intensity
 
-  Set the LED intensity.
+  Adjust the LED intensity.
 
   **Valid values**: Template Parameter, 0-255
 
@@ -362,7 +406,7 @@ This is a special action, without validator. To trigger the validity change dete
 
 ### Local Commands
 
-Once you have finished a configuration you should hit the **Store** button in the local commands panel. This will save your configuration onto your Grid controllers. Local Store saves ***all*** your non-global settings, not only on the specific Element Settings you see on Grid Editor's user interface.
+Once you have finished a configuration you should hit the **Store** button in the local commands panel. This will save your configuration onto your Grid controllers. Local Store saves ***all* your non-global settings**, not only on the specific Element Settings you see on Grid Editor's user interface.
 
 The **Recall** is available on the user interface, although it does not reload the connected Grid controller's configuration onto the Grid Editor software. This is a feature we are currently working on.
 
@@ -374,7 +418,7 @@ The **Clear** button clears ***all*** the non-global configuration from you conn
 
 ## Feedback form
 
-We have implemented in the alpha release a feedback form, with a simple text box where you can send a direct email to us to say hello or share your experience, bug findings or feature requests.
+We have implemented in the alpha release a feedback form, with a simple text box where you can send a direct email to us to say hello or share your experience, help us in splatting bugs or send us feature requests.
 
 You can also subscribe to our newsletter, privacy policy applies.
 
@@ -382,7 +426,7 @@ You can also subscribe to our newsletter, privacy policy applies.
 
 ## Navigation
 
-On different screen sizes, the Global and Element Settings panels may overlap your control surface, resulting in inaccessible control elements. You can resize the window or use the `Alt + Left Click ` mouse movement to pan the control surface.
+On different screen sizes, the Global and Element Settings panels may overlap your control surface, resulting in inaccessible control elements. You can **resize** the window or use the `Alt + Left Click ` mouse movement to **pan** the control surface.
 
 ## Note on Privacy
 
@@ -394,6 +438,5 @@ We use a library called uuid to generate a unique user id without using any pers
 
 We do believe analytics is a necessary evil to help us shape the future of Grid. Won't abuse your trust nor your data.
 
-> This privacy note is far from a relevant GDPR privacy policy, that will come later. Relevant bits from our privacy policy apply for the Grid Editor software apply.
-
+> This privacy note is far from a relevant GDPR privacy policy, that will come later. Relevant bits from our privacy policy applies for the Grid Editor software.
 
