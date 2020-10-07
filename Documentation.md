@@ -1,3 +1,5 @@
+# Grid Editor
+
 Grid Editor is the configuration software for Grid modular MIDI controllers. It's a cross-platform application working on Mac OS, Windows and Linux. Designed to allow in-depth customization for Grid users. It's an open-source project, based on svelte, nodejs and electron.
 
 > Grid Editor is in *alpha* state. The word *alpha* refers to the maturity of the software, bugs and crashes are expected. Please stick with us, doing our best to improve the software.
