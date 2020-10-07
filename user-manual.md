@@ -1,3 +1,34 @@
+# Contents 
+  * [Overview](#overview)
+  * [Connecting](#connecting)
+  * [Global Settings](#global-settings)
+    + [Banks](#banks)
+    + [Global Commands](#global-commands)
+  * [Element Settings](#element-settings)
+    + [Events](#events)
+      - [How it works](#how-it-works)
+      - [Event Types](#event-types)
+        * [bank init](#bank-init)
+        * [absolute value change](#absolute-value-change)
+        * [relative value change (*coming soon*)](#relative-value-change---coming-soon--)
+        * [down](#down)
+        * [up](#up)
+    + [Actions](#actions)
+      - [How it works](#how-it-works-1)
+        * [Template Parameters](#template-parameters)
+      - [Action Types](#action-types)
+        * [MIDI Dynamic](#midi-dynamic)
+        * [MIDI Static](#midi-static)
+        * [LED Color](#led-color)
+        * [LED Phase](#led-phase)
+        * [RAW](#raw)
+    + [Local Commands](#local-commands)
+  * [Feedback form](#feedback-form)
+  * [Navigation](#navigation)
+  * [Note on Privacy](#note-on-privacy)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Grid Editor
 
 Grid Editor is the configuration software for Grid modular MIDI controllers. It's a cross-platform application working on Mac OS, Windows and Linux. Designed to allow in-depth customization for Grid users. It's an open-source project, based on svelte, nodejs and electron.
