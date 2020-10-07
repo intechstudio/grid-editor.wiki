@@ -1,4 +1,12 @@
-# Contents 
+- [Grid Editor](#grid-editor)
+  * [Install Guide](#install-guide)
+    + [Mac OS](#mac-os)
+      - [Download](#download)
+      - [Update](#update)
+    + [Windows](#windows)
+      - [Download](#download-1)
+      - [Update](#update-1)
+    + [Linux](#linux)
   * [Overview](#overview)
   * [Connecting](#connecting)
   * [Global Settings](#global-settings)
