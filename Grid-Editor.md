@@ -11,7 +11,7 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 - Set specific settings on each control element on the Element Settings panel;
 - Bottom menu bar with Grid Editor (left) and Grid Firmware (right) versions.
 
-<img src="./assets/overview.png" alt="overview" style="zoom:60%;" />
+<img src="./wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
 
 ## Connecting
 
