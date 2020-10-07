@@ -105,13 +105,13 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 - **Right**: Set specific settings on each control element on the Element Settings panel;
 - **Bottom**: Menu bar with Grid Editor (left) and Grid Firmware (right) versions.
 
-![Overview](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/overview.png)
+![Overview](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/overview.png)
 
 ## Connecting
 
 On the top you can select and open possible Grid serial ports to start communication with the **Open** button and its companion dropdown menu. These ports are only visible if you connect your controller(s) to your computer. After selecting the desired serial port (starting with **Grid**) hit **Open** and you should see your control surface appear on your screen.
 
-![Connect Port](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/connect_port.PNG)
+![Connect Port](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/connect_port.PNG)
 
 Properties of the bar at the top of the Editor window:
 
@@ -127,7 +127,7 @@ Properties of the bar at the top of the Editor window:
 
 Global Settings panel reflects changes made on all the connected control modules as a control surface. As of today, Bank settings are the global settings.
 
-![Global Settings](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/global_settings.PNG)
+![Global Settings](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/global_settings.PNG)
 
 ### Banks
 
@@ -163,7 +163,7 @@ A Control Element refers to a specific potentiometer, button, encoder or fader o
 
 The top of the Element Settings panel will show which <span style="color:#e4d203;background:#2a3439;padding-left:4px;padding-right:4px;">module</span> type and <span style="color:#e4d203;background:#2a3439; padding-left:4px;padding-right:4px;">control element number</span> you are interacting with.
 
-![Element Settings Top](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/elementsettingstop.png")
+![Element Settings Top](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/elementsettingstop.png")
 
 > Encoders (EN16) can be selected by pressing the knobs!
 
@@ -226,7 +226,7 @@ Actions describe functions that you can assign to inputs (events) on a per-Eleme
 
 From a drop-down list you can choose various actions. Each action has different input fields. Some input fields will offer suggestions for the given action. An action and its values have to be validated before configuration can happen. Actions have an order number, they are sent out to the computer in order from top to bottom. Each action has a name,  two order change buttons and a remove button.
 
-![How It Works](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/how_it_works.png)
+![How It Works](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/how_it_works.png)
 
 ##### Template Parameters
 
@@ -269,7 +269,7 @@ Grid's unique feature is that you can reposition interconnected modules on the f
 
 By default Grid sends MIDI Dynamic actions upon interacting with Control Elements. You can overwrite the default behaviour by using the MIDI Dynamic action. In MIDI Dynamic mode the MIDI channel used to send out the MIDI messages are determined by Grid, based on the position of the module.
 
-![Midi dynamic ](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/midi_dynamic.png)
+![Midi dynamic ](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/midi_dynamic.png)
 
 - First Input Field (Command)
 
@@ -299,7 +299,7 @@ By default Grid sends MIDI Dynamic actions upon interacting with Control Element
 
 With the MIDI static action you can define a full MIDI message, including the MIDI channel.
 
-![Midi static](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/midi_static.png)
+![Midi static](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/midi_static.png)
 
 - Channel
 
@@ -337,7 +337,7 @@ LED Color action is used to set the color of a Control Element.
 
 > It's best used with LED Phase action: LED Color will only set the color, LED Phase handles the LED intensity!
 
-![Led color](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/led_color.png)
+![Led color](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/led_color.png)
 
 - Element
 
@@ -386,7 +386,7 @@ LED Color action is used to set the color of a Control Element.
 
 The LED Phase action changes the intensity of a LED.
 
-![Led phase](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/led_phase.png)
+![Led phase](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/led_phase.png)
 
 - Element
 
@@ -418,7 +418,7 @@ This is a special action, without validator. To trigger the validity change dete
 
 > This is a development tool mostly for now, although with further documentation interesting things can be presented, like sending SySex or other unique messages to the computer.
 
-![Raw](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/raw.png)
+![Raw](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/raw.png)
 
 ### Local Commands
 
@@ -428,7 +428,7 @@ The **Recall** is available on the user interface, although it does not reload t
 
 The **Clear** button clears ***all*** the non-global configuration from you connected control surface.
 
-![Store local](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/store_local.PNG)
+![Store local](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/store_local.PNG)
 
 ## Feedback form
 
@@ -436,7 +436,7 @@ We have implemented in the alpha release a feedback form, with a simple text box
 
 You can also subscribe to our newsletter, privacy policy applies.
 
-![Feedback form](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/feedback_form.PNG)
+![Feedback form](https://raw.githubusercontent.com/intechstudio/grid-editor/stable/wiki/assets/feedback_form.PNG)
 
 ## Navigation
 
