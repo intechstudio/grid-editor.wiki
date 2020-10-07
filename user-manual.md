@@ -41,7 +41,19 @@
 
 Grid Editor is the configuration software for Grid modular MIDI controllers. It's a cross-platform application working on Mac OS, Windows and Linux. Designed to allow in-depth customization for Grid users. It's an open-source project, based on svelte, nodejs and electron.
 
-> Grid Editor is in *alpha* state. The word *alpha* refers to the maturity of the software, bugs and crashes are expected. Please stick with us, doing our best to improve the software.
+<div style="width:100%;padding:16px;margin-top:8px;margin-bottom:8px;border-left:solid 4px red;">
+	<p style="font-weight:bold;">
+		Important Notice!    
+	</p>
+	<p>
+    	In order to use the Grid Editor software, first you need to install the new firmware on your Grid modular MIDI controller.
+	</p>
+    <a href="https://github.com/intechstudio/grid-fw/wiki/user-manual">
+Guide to update the firmware can be found here!</a>
+    <p>
+        Grid Editor is in <i>alpha</i> state. The word <i>alpha</i> refers to the maturity of the software, bugs and crashes are expected. Please stick with us, doing our best to improve the software.
+    </p>
+</div>
 
 ## Install Guide
 
