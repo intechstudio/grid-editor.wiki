@@ -13,7 +13,7 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 
 <img src="https://github.com/intechstudio/grid-editor/tree/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
 
-[overview](https://github.com/intechstudio/grid-editor/tree/master/wiki/assets/overview.png)
+![overview](https://github.com/intechstudio/grid-editor/tree/master/wiki/assets/overview.png)
 
 ## Connecting
 
