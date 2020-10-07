@@ -105,7 +105,7 @@ Opening up the Grid Editor, a similar view should be visible (yes, if you have E
 - **Right**: Set specific settings on each control element on the Element Settings panel;
 - **Bottom**: Menu bar with Grid Editor (left) and Grid Firmware (right) versions.
 
-<img src=".https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
+<img src="https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/overview.png" alt="overview" style="zoom:60%;" />
 
 ## Connecting
 
